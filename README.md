@@ -15,8 +15,13 @@ Greater Montréal, Québec, Canada · DEC at Collège de Maisonneuve, graduation
 | [Splunk and AD Monitoring](https://github.com/samy1231353235/splunk-active-directory-monitoring) | Two dashboards, six panels, Windows metrics and AD group auditing |
 | [Cybersecurity Lab Assessments](https://github.com/samy1231353235/cybersecurity-lab-assessments) | Isolated Docker lab, traffic analysis and file integrity verification |
 
+| [SQL Server Access Management](https://github.com/samy1231353235/active-directory-powershell/tree/main/docs/academic-case-studies/sql-server-access-management) | AD groups, SQL permissions and 35 historical authorization outcomes (principal-label caveat) |
+| [Linux Storage](https://github.com/samy1231353235/proxmox-high-availability-cluster/tree/main/docs/academic-case-studies/linux-storage-and-replication) | Original RAID1, RAID5 and LVM evidence |
+
+The last two projects are documented in related public repositories; Cisco OSPF validation is pending.
+
 ## Skills
-Azure · Terraform · Ansible · PowerShell · Linux · Windows Server · Active Directory · Cisco IOS · Proxmox · Prometheus · Grafana · Splunk
+Azure · Terraform · Ansible · PowerShell · Linux · Windows Server · Active Directory · Cisco IOS · Proxmox · Prometheus · Grafana · Splunk · SQL Server · RAID · LVM
 
 These are academic laboratory projects. Documentation and selected portfolio improvements are AI-assisted.
 
